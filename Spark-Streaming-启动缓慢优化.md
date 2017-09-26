@@ -8,3 +8,4 @@ Welcome to the spark_lean wiki!
 - 用户采用的createDirectStream，需要分析下这种模式下partition和executor如何关联
 
 ## 分析
+- 内存
