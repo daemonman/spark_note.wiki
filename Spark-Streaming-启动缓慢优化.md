@@ -12,6 +12,6 @@ Welcome to the spark_lean wiki!
 ## 分析
 - 内存
 
-##改进方案
+## 改进方案
 - executor能不能均匀分配到各个节点
 - 数据缓存的级别是到什么级别
