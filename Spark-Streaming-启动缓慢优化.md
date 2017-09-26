@@ -1,6 +1,6 @@
 
 # Spark Streaming启动缓慢
-- [参考文档]（https://github.com/lw-lin/CoolplaySpark/tree/master/Spark%20Streaming%20%E6%BA%90%E7%A0%81%E8%A7%A3%E6%9E%90%E7%B3%BB%E5%88%97）
+-  [参考文档](https://github.com/lw-lin/CoolplaySpark/tree/master/Spark%20Streaming%20%E6%BA%90%E7%A0%81%E8%A7%A3%E6%9E%90%E7%B3%BB%E5%88%97)
 ## 现象
 某个streaming应用在启动的时候，处理第一个streaming批次和第二个批次时间很长，后续处理正常毫秒级别。从日志中可以看到在启动的时候会从关系型数据库中加载数据，主要时间消耗在这段。
 
