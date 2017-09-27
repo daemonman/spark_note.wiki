@@ -23,7 +23,13 @@ DStream 和 DStreamGraph，定义的静态的计算逻辑。
 ### 2.2Job动态生成
 总体负责调度的类是JobScheduler:JobGenerator,ReceiverTracker。
 JobGenerator中维护了一个定时器，定期为每个batch生成RDD DAG的实例。
+ReveiverTracker 将目前已经收集到的数据进行一次allocate
 ### 2.3数据的产生与导入
+1.Reveiver的指挥ReveiverTracker分发多个job到多个executor上，启动ReceiverSupervisor实例；
+2.ReceiverSupervisor启动后马上生成一个用户的receiver实现，通过调用Receiver.onStart();启动后Receiver不断的接受数据给ReceiverSupervisor
+3.每次成块的数据在executor存储完成后，ReceiverSupervisor及时上报块数据的meta信息给driver的ReceiverTracker。
+4.ReceiverTracker接受到meta信息直接转给自己的成员ReceiverBlockTracker
+5.ReceiverinputDStream 在每个batch去检查ReceiverTracker收到块数据的meta信息，界定哪些需要在本batch内处理。
 
 ### 2.4长时容错
 
