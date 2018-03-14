@@ -5,3 +5,4 @@ Welcome to the spark_issue wiki!
 
 ## issue列表
 - [Spark Streaming 启动缓慢优化](https://github.com/daemonman/spark_issue/wiki/Spark-Streaming-%E5%90%AF%E5%8A%A8%E7%BC%93%E6%85%A2%E4%BC%98%E5%8C%96)
+- 【Spark Streaming 消费大消息异常】https://github.com/daemonman/spark_issue/wiki/Spark-Streaming-%E6%B6%88%E8%B4%B9Kafka%E5%A4%A7%E6%B6%88%E6%81%AF%E5%BC%82%E5%B8%B8
