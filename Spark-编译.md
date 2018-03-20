@@ -13,4 +13,4 @@ code路径：/opt/bill_folder/code/fic70
 
 编译spark2x：mvn -Phive-thriftserver -Phive -Pyarn -Phadoop-2.7 -Dhadoop.version=2.7.2 -Dhbase.version=1.0.2 -Dzookeeper.version=3.5.1 -DskipTests -Dmanifest.version=1.3.0 clean install -Dcheckstyle.skip=true -Dscalastyle.skip=true -s /opt/bill_folder/soft/apache-maven-3.3.9/fic70_v1r2c70_public_kernel_settings.xml
 
-编译spark1.5:mvn  -DskipTests -Dmanifest.version=1.3.0 clean install -Dcheckstyle.skip=true -Dscalastyle.skip=true -s /opt/bill_folder/soft/apache-maven-3.3.9/fic70_v1r2c70_public_1.5_settings.xml
+编译spark1.5:mvn -Pbigtop-dist  -Phive-thriftserver -Phive -Pyarn  -Psparkr -Pdatasight-hadoop-2.7 -Phbase -Pexample -Dmaven.compile.fork=true  -Dhadoop.version=2.7.2 -Dhbase.version=1.3.1 -Dzookeeper.version=3.5.1 -DskipTests -Dmanifest.version=1.5.1-V100R002C50RC2SPC200 clean install -s /opt/bill_folder/soft/apache-maven-3.3.9/fic70_v1r2c70_public_1.5_settings.xml
