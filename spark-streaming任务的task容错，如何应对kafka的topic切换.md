@@ -1,0 +1,2 @@
+# 背景
+streaming使用direct的api的时候，如何应对kafka的主备切换
