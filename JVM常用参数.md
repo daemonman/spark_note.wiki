@@ -1,0 +1,1 @@
+[jvm常用参数](http://ifeve.com/useful-jvm-flags-part-4-heap-tuning/)
